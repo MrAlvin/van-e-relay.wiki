@@ -27,8 +27,8 @@ DC-DC converter option usable for 12V and 24V systems
 
 Some DC-DC module data:
 * Input voltage: DC 6V-55V
-* Yellow model (preferred option) is max 2A output (needs heat-sink-pad for above 1A)
-* (Yellow model) Working temperature: -40 ° C ~ +85 ° C
+* Yellow model (preferred option) is max 2A output (use heat-sink-pad for above 1A)
+* (Yellow model) Working temperature: -40°C ~ +85°C
 
 ###  Revision C4
 DC-DC converter option usable for 12V and 24V systems
@@ -36,8 +36,16 @@ DC-DC converter option usable for 12V and 24V systems
 
 Some DC-DC module data:
 * Input voltage: DC 6V-55V
-* Yellow model (preferred option) is max 2A output (needs heat-sink-pad for above 1A)
-* (Yellow model) Working temperature: -40 ° C ~ +85 ° C
+* Yellow model (preferred option) is max 2A output (use heat-sink-pad for above 1A)
+* (Yellow model) Working temperature: -40°C ~ +85°C
+
+DC-DC converter option usable for 12V and 24V systems
+* [Ebay example (Black module)](https://www.ebay.com/itm/204303410491)
+
+Some DC-DC module data:
+* Input voltage: DC 6V-100V 
+* Output current: 3A (maximum peak) long time current within 2A (use heat-sink-pad for above 1A)
+* Operating temperature: -40°℃ ~ +125°℃
 
 ###  Revcision C4-F2
 DC-DC converter option usable for 12V and 24V systems
@@ -45,7 +53,15 @@ DC-DC converter option usable for 12V and 24V systems
 
 Some DC-DC module data:
 * Input voltage: DC 6V-55V
-* Yellow model (preferred option) is max 2A output (needs heat-sink-pad for above 1A)
-* (Yellow model) Working temperature: -40 ° C ~ +85 ° C
+* Yellow model (preferred option) is max 2A output (use heat-sink-pad for above 1A)
+* (Yellow model) Working temperature: -40°C ~ +85°C
+
+DC-DC converter option usable for 12V and 24V systems
+* [Ebay example (Black module)](https://www.ebay.com/itm/204303410491)
+
+Some DC-DC module data:
+* Input voltage: DC 6V-100V 
+* Output current: 3A (maximum peak) long time current within 2A (use heat-sink-pad for above 1A)
+* Operating temperature: -40°℃ ~ +125°℃
 
 
