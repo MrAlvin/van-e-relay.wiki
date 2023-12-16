@@ -2,11 +2,50 @@
 
 Details about the PCBs
 
-* Version C3
-* Version C4
+###  Version C3
+* Same size of PCB (104 x 80 mm)
+* and same placement of screw holes, as the Original design (envelop of 114 x 80 mm).
 
-Revision details
+### Version C4
+* 100 x 84 mm envelope for everything - PCB as well as screw holes.
 
-* Revision C3C
-* Revision C4
-* Revcision C4-F2
+## Revision details
+
+### Revision C3C
+
+DC-DC converter option usable for 12V systems
+* [Google search for MP1584 module](https://www.google.com/search?q=mp1584)
+* [AliExpress option for MP1584 module](https://www.aliexpress.com/item/1005003969411679.html)
+
+Some DC-DC module data:
+* Input Voltage: 4.5-28V
+* Efficiency: 96%(max)
+* Operating temperature: Industrial grade (-40 to + 85 C)
+
+DC-DC converter option usable for 12V and 24V systems
+* [Ebay example of module](https://www.ebay.com/itm/353553973994)
+
+Some DC-DC module data:
+* Input voltage: DC 6V-55V
+* Yellow model (preferred option) is max 2A output (needs heat-sink-pad for above 1A)
+* (Yellow model) Working temperature: -40 ° C ~ +85 ° C
+
+###  Revision C4
+DC-DC converter option usable for 12V and 24V systems
+* [Ebay example of module](https://www.ebay.com/itm/353553973994)
+
+Some DC-DC module data:
+* Input voltage: DC 6V-55V
+* Yellow model (preferred option) is max 2A output (needs heat-sink-pad for above 1A)
+* (Yellow model) Working temperature: -40 ° C ~ +85 ° C
+
+###  Revcision C4-F2
+DC-DC converter option usable for 12V and 24V systems
+* [Ebay example of module](https://www.ebay.com/itm/353553973994)
+
+Some DC-DC module data:
+* Input voltage: DC 6V-55V
+* Yellow model (preferred option) is max 2A output (needs heat-sink-pad for above 1A)
+* (Yellow model) Working temperature: -40 ° C ~ +85 ° C
+
+
