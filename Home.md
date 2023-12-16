@@ -1,4 +1,4 @@
-# Welcome to the Van-E-Relay wiki!
+# Welcome to the Van-Electronic-Relay wiki!
 
 Details about the PCBs
 
